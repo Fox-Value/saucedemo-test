@@ -1,0 +1,1 @@
+Изучал работу GitHub Actions
